@@ -1,0 +1,26 @@
+[gd_scene load_steps=4 format=3 uid="uid://cordd7l0at0lb"]
+
+[ext_resource type="Script" uid="uid://byfyb06bw86b5" path="res://scenes/moving_platform.gd" id="1_2onec"]
+[ext_resource type="Texture2D" uid="uid://dlitgwey2gklj" path="res://assets/sprites/platforms.png" id="1_6xvjr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2onec"]
+size = Vector2(32, 9)
+
+[node name="MovingPlatform" type="AnimatableBody2D"]
+script = ExtResource("1_2onec")
+speed = 30
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_6xvjr")
+region_enabled = true
+region_rect = Rect2(16, 0, 32, 16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -3.5)
+shape = SubResource("RectangleShape2D_2onec")
+
+[node name="RayRight" type="RayCast2D" parent="."]
+target_position = Vector2(20, 0)
+
+[node name="RayLeft" type="RayCast2D" parent="."]
+target_position = Vector2(-20, 0)
