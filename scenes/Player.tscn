@@ -1,7 +1,7 @@
 [gd_scene load_steps=26 format=3 uid="uid://dhyisjm5a0uw0"]
 
 [ext_resource type="Texture2D" uid="uid://dswi6xgisnbpj" path="res://assets/sprites/knight.png" id="1_p0vlq"]
-[ext_resource type="Script" uid="uid://w8s3gqbav6g3" path="res://scenes/player.gd" id="1_v6fml"]
+[ext_resource type="Script" uid="uid://w8s3gqbav6g3" path="res://scripts/player.gd" id="1_v6fml"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_v6fml"]
 atlas = ExtResource("1_p0vlq")
