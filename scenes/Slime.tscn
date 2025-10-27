@@ -1,7 +1,7 @@
 [gd_scene load_steps=10 format=3 uid="uid://bx6j1050ybvuc"]
 
 [ext_resource type="Texture2D" uid="uid://ljkq7soh3cnd" path="res://assets/sprites/slime_green.png" id="1_15vis"]
-[ext_resource type="Script" uid="uid://bh5h7j5wdsaob" path="res://scenes/slime.gd" id="1_wcugo"]
+[ext_resource type="Script" path="res://scenes/slime.gd" id="1_wcugo"]
 [ext_resource type="PackedScene" uid="uid://pr3u8805am0t" path="res://scenes/killzone.tscn" id="2_2hd65"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_2hd65"]
